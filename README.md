@@ -1,1 +1,1 @@
-![This is a alt text.](/image/backpanel.png "This is a sample image.")
+![This is a alt text.](/images/backpanel.png "This is a sample image.")
